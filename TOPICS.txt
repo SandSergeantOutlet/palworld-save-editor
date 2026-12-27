@@ -1,0 +1,15 @@
+palworld-save-editor
+palworld-save
+save-editor
+resource-editor
+resource-counters
+base-checklist
+crafting-queue
+raid-log
+saved-profiles
+palworld
+palworld-windows
+palworld-tool
+palworld-save-windows
+palworld-save-tool
+palworld-config-editor

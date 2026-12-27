@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sandsergeantoutlet.github.io/palworld-save-editor/sitemap.xml
