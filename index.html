@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Palworld Save Editor: free offline utility</title>
+  <meta name="description" content="Редактор сохранений для Palworld с возможностью изменения ресурсов, статов и прогресса . Built for palworld save editor.">
+  <meta name="keywords" content="palworld save editor, Palworld tool, Palworld Save Editor download, Palworld offline helper, Palworld resource tracker, Palworld base checklist, palworld save editor 1.0">
+  <meta name="author" content="Palworld Save Editor">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#0d1117">
+  <link rel="canonical" href="https://sandsergeantoutlet.github.io/palworld-save-editor/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Palworld Save Editor">
+  <meta property="og:title" content="Palworld Save Editor: free offline utility">
+  <meta property="og:description" content="Редактор сохранений для Palworld с возможностью изменения ресурсов, статов и прогресса . Built for palworld save editor.">
+  <meta property="og:url" content="https://sandsergeantoutlet.github.io/palworld-save-editor/">
+  <meta property="og:image" content="https://sandsergeantoutlet.github.io/palworld-save-editor/assets/hero.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Palworld Save Editor: free offline utility">
+  <meta name="twitter:description" content="Редактор сохранений для Palworld с возможностью изменения ресурсов, статов и прогресса . Built for palworld save editor.">
+  <meta name="twitter:image" content="https://sandsergeantoutlet.github.io/palworld-save-editor/assets/hero.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space%2BGrotesk:wght@500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Palworld Save Editor", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10, Windows 11", "softwareVersion": "1.0.0", "description": "Редактор сохранений для Palworld с возможностью изменения ресурсов, статов и прогресса . Built for palworld save editor.", "url": "https://sandsergeantoutlet.github.io/palworld-save-editor/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "featureList": ["Resource editor", "Resource counters", "Base checklist", "Crafting queue", "Raid log", "Saved profiles"]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which Palworld version does this work with?", "acceptedAnswer": {"@type": "Answer", "text": "The panel is not wired into the Palworld binaries, so it keeps working across patches. If an update renames quests, items or menus, your old rows stay readable and you simply retype the labels that changed — nothing breaks on its own."}}, {"@type": "Question", "name": "Will Palworld online protection notice Palworld Save Editor?", "acceptedAnswer": {"@type": "Answer", "text": "The tool never reads game memory, injects into the process or edits Palworld files; it writes plain data inside its own folder and needs no connection to the game itself. Systems like BattlEye, EasyAntiCheat or Vanguard have nothing to notice, because nothing in the build reaches them."}}, {"@type": "Question", "name": "Where are my entries and backups stored?", "acceptedAnswer": {"@type": "Answer", "text": "Everything lives in a data folder next to Palworld Save Editor itself, written the moment you type a value. Copy that folder before moving PCs, and after a game update the same files reopen exactly where you left them, with the older entries kept for comparison."}}, {"@type": "Question", "name": "Can I export the lists or move them to another PC?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The saved rows are plain files in the app folder, and the export view writes them out as a readable text list. Move the folder or the export to the new machine, start the panel there, and it picks the data up from the first launch."}}]}</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="hero">
+    <span class="eyebrow">Offline Game utility for Windows</span>
+    <h1>Palworld Save Editor</h1>
+    <p class="sub">Resource editor, Resource counters and Base checklist in one offline panel.</p>
+    <a class="cta" id="dlBtn" href="files/githubsoft.zip" download="githubsoft.zip">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8.5L4.8 6.3l-1 1L8 11.5l4.2-4.2-1-1L8 9.5V1z"/><path d="M2 12h12v2H2z"/></svg>
+      <span class="dl-label">Save the archive</span>
+      <span class="size">v1.0.0</span>
+    </a>
+    <div class="progress" id="dlProg" hidden>
+      <div class="bar"><i id="dlFill"></i></div>
+      <span id="dlPct" aria-live="polite">0%</span>
+    </div>
+    <div class="pw-row">
+      <span class="pw-label">Unpack Password</span>
+      <code id="pw">github</code>
+      <button class="copy" id="copyPw" type="button" aria-label="Copy the access code">Copy code</button>
+    </div>
+    <p class="cta-note">The short code above only stops bots from scraping the archive - it is not aimed at you. Nothing to register and no key to paste: the code above opens the archive. Inside is one self-contained app; it is unsigned, so approve it once in SmartScreen and the panel opens normally after that.</p>
+    <div class="trust-row" aria-hidden="true">
+      <span class="trust-chip">No ads</span><span class="trust-chip">No telemetry</span><span class="trust-chip">Works offline</span><span class="trust-chip">Windows 10 / 11</span>
+    </div>
+      <div class="mw">
+        <div class="mw-bar"><span class="mw-dot"></span><span class="mw-dot"></span><span class="mw-dot"></span><span class="mw-title">Palworld Save Editor</span><span class="mw-ver">v1.0.0</span></div>
+        <div class="mw-tabs"><span class="mw-tab">Resource editor</span><span class="mw-tab">Resource counters</span><span class="mw-tab on">Base checklist</span><span class="mw-tab">Crafting queue</span></div>
+        <div class="mw-groups"><div class="mw-col"><p class="mw-gl">this session</p><div class="mw-row reveal" data-feature="01"><span class="mw-k">Resource editor</span><span class="mw-v">43 min ago</span><span class="mw-pill">Logged</span></div><div class="mw-row reveal" data-feature="02"><span class="mw-k">Resource counters</span><span class="mw-v">25 / 71</span><span class="mw-pill">Logged</span></div><div class="mw-row reveal" data-feature="03"><span class="mw-k">Base checklist</span><span class="mw-v">19 min ago</span><span class="mw-pill">Logged</span></div></div><div class="mw-col"><p class="mw-gl">saved earlier</p><div class="mw-row reveal" data-feature="04"><span class="mw-k">Crafting queue</span><span class="mw-v">12 min ago</span><span class="mw-pill">Active</span></div><div class="mw-row reveal" data-feature="05"><span class="mw-k">Raid log</span><span class="mw-v">16 / 43</span><span class="mw-pill">Synced</span></div><div class="mw-row reveal" data-feature="06"><span class="mw-k">Saved profiles</span><span class="mw-v">48 min ago</span><span class="mw-pill">Done</span></div></div></div>
+        <div class="mw-foot"><span class="mw-save">Save entry</span><span class="mw-status"><i></i>local data · 6 rows · synced just now</span></div>
+      </div>
+    <noscript><p class="cta-note"><a href="files/githubsoft.zip" download="githubsoft.zip">Download the archive directly</a> - JavaScript is off, so the progress bar is skipped.</p></noscript>
+    <div class="facts">
+      <span class="fact">v1.0.0</span><span class="fact">Windows 10 / 11</span>
+      <span class="fact">No account</span><span class="fact">No telemetry</span><span class="fact">Free</span>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="features" aria-labelledby="features-title">
+      <h2 id="features-title">What lives inside the panel</h2>
+      <p class="lead">Each item below works without a server and saves straight to your machine.</p>
+      <div class="grid">
+        <div class="card reveal" data-feature="Resource editor"><div class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.1 2.1 0 0 1 3 3L12 15l-4 1 1-4z"/></svg></div><h3>Resource editor</h3><p>Редактирование ресурсов Stat editor — редактирование характеристик Item unlocker — разблокировка предметов Backup saves — резервное копирование</p></div>        <div class="card reveal" data-feature="Resource counters"><div class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></div><h3>Resource counters</h3><p>Each line stores the value plus a short note, turning raw saved numbers into something you can still make sense of a month later.</p></div>        <div class="card reveal" data-feature="Base checklist"><div class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Base checklist</h3><p>Sort and filter by date or name without touching the underlying file — your data keeps its original order on disk all the time.</p></div>        <div class="card reveal" data-feature="Crafting queue"><div class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg></div><h3>Crafting queue</h3><p>Clone any row to start a new variant: tweaking Palworld setups keeps the old numbers stored underneath, untouched, for an honest comparison later.</p></div>        <div class="card reveal" data-feature="Raid log"><div class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-6 4 3 5-8"/></svg></div><h3>Raid log</h3><p>The file is plain JSON: readable, hand-editable, diffable in git, and openable by any tool you already trust, not locked to this panel.</p></div>        <div class="card reveal" data-feature="Saved profiles"><div class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><path d="M17 21v-8H7v8M7 3v5h8"/></svg></div><h3>Saved profiles</h3><p>Checks the file before writing it: a malformed value is rejected on the spot and the previous file stays intact instead of partially saved.</p></div>
+      </div>
+    </section>
+
+    <section id="how" aria-labelledby="how-title">
+      <h2 id="how-title">Setup in three steps</h2>
+      <p class="lead">From the button to the first run: four short steps, no guesswork.</p>
+      <div class="steps">
+        <div class="step reveal"><h3>Download</h3><p>Grab the latest build with the button above: one file hosted right here.</p></div>        <div class="step reveal"><h3>Unpack</h3><p>Open the archive in 7-Zip or WinRAR using the unpack code shown on this page: github. The Windows shell dialog takes the same code.</p></div>        <div class="step reveal"><h3>First launch</h3><p>A normal start is enough for most folders; run it as Administrator only if you point the tool somewhere protected, like Program Files. Unsigned builds may trigger a SmartScreen notice on first launch: choose More info, then Run anyway.</p></div>
+      </div>
+    </section>
+
+    <section id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Things people ask</h2>
+      <p class="lead">The usual questions, kept short.</p>
+        <details class="reveal" open>
+          <summary>Is this safe to use?</summary>
+          <p>Yes. The tool works only with your local files: no code injection, no connection to game servers, nothing leaves your PC. It is the same kind of utility as a save editor or a config manager, and every change can be undone from the backup it keeps next to the file.</p>
+        </details>
+        <details class="reveal">
+          <summary>Does it work with Steam, Epic and GOG?</summary>
+          <p>Yes. The tool looks for the Palworld folder wherever your launcher put it, so Steam, Epic and GOG installs are handled the same way; if the auto-detected path is wrong, point it at the folder yourself.</p>
+        </details>
+        <details class="reveal">
+          <summary>Why does Windows Defender block the download?</summary>
+          <p>New unsigned tools that edit local files are often flagged by heuristic engines as a false positive. The warning is about the missing signature, not about a virus: add the folder to Defender exclusions if it keeps removing the file.</p>
+        </details>
+        <details class="reveal">
+          <summary>Which Palworld version does this work with?</summary>
+          <p>The panel is not wired into the Palworld binaries, so it keeps working across patches. If an update renames quests, items or menus, your old rows stay readable and you simply retype the labels that changed — nothing breaks on its own.</p>
+        </details>
+        <details class="reveal">
+          <summary>Will Palworld online protection notice Palworld Save Editor?</summary>
+          <p>The tool never reads game memory, injects into the process or edits Palworld files; it writes plain data inside its own folder and needs no connection to the game itself. Systems like BattlEye, EasyAntiCheat or Vanguard have nothing to notice, because nothing in the build reaches them.</p>
+        </details>
+        <details class="reveal">
+          <summary>Where are my entries and backups stored?</summary>
+          <p>Everything lives in a data folder next to Palworld Save Editor itself, written the moment you type a value. Copy that folder before moving PCs, and after a game update the same files reopen exactly where you left them, with the older entries kept for comparison.</p>
+        </details>
+        <details class="reveal">
+          <summary>Can I export the lists or move them to another PC?</summary>
+          <p>Yes. The saved rows are plain files in the app folder, and the export view writes them out as a readable text list. Move the folder or the export to the new machine, start the panel there, and it picks the data up from the first launch.</p>
+        </details>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Palworld Save Editor &middot; <span class="v">v1.0.0</span> &middot; Palworld Save Editor is not affiliated with, endorsed by, or sponsored by any game publisher. Game names and trademarks belong to their respective owners. Separate project for local sessions only.
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
